@@ -110,6 +110,9 @@ header {
   justify-content: space-between;
   align-items: center;
   margin: 300px 20px;
+  animation: show 5s ease-in-out;
+  animation-timeline: view();
+  animation-range: entry 0% cover;
 }
 
 .caption {
@@ -199,6 +202,8 @@ header {
   height: 500px;
   width: 90%;
   margin: 300px;
+  animation: show 1s ease-in-out;
+  animation-timeline: view();
 }
 
 .about {
@@ -242,6 +247,8 @@ header {
   border-radius: 16px;
   min-height: 600px;
   width: 90%;
+    animation: show 2s ease-in-out;
+  animation-timeline: view();
 }
 
 .menu-caption {
@@ -353,6 +360,9 @@ header {
   justify-content: center;
   align-items: center;
   font-family: "Righteous", sans-serif;
+    animation: show 3s ease-in-out;
+    animation-delay: 0.5s;
+  animation-timeline: view();
 }
 
 .contact-cards {
@@ -549,5 +559,23 @@ footer {
     padding: 30px 20px;
     text-align: center;
     font-family: "Poppins", sans-serif;
+  }
+}
+
+@keyframes show {
+  0%{
+   opacity: 0.5;
+   /* scale: 0.5; */
+   transform: translateX(-200px);
+  }
+  50%{
+    opacity: 1;
+    /* scale: 1; */
+    transform: translateX(0px)
+  }
+  100%{
+    opacity: 0.5;
+    /* scale: 0.5; */
+    transform: translateX(200px);
   }
 }
